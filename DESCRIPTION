@@ -1,14 +1,17 @@
 Package: GSAR
 Type: Package
 Title: Gene Set Analysis in R
-Version: 1.49.0
-Date: 2025-5-12
-Author: Yasir Rahmatallah <yrahmatallah@uams.edu>, Galina Glazko <gvglazko@uams.edu>
-Maintainer: Yasir Rahmatallah <yrahmatallah@uams.edu>, Galina Glazko <gvglazko@uams.edu>
-Depends: R (>= 3.0.1), igraph (>= 0.7.1)
+Version: 1.49.1
+Date: 2026-12-15
+Authors@R: c(
+    person("Yasir", "Rahmatallah", email = "yrahmatallah@uams.edu", role = c("aut", "cre"),
+    comment = c(ORCID = "0000-0002-8176-6328")),
+    person("Galina", "Glazko", email = "gvglazko@uams.edu", role = c("aut"),
+    comment = c(ORCID = "0000-0002-0570-5304"))
+    )
+Depends: R (>= 4.6.0), igraph (>= 0.7.1)
 Imports: stats, graphics
 Suggests: MASS, GSVAdata, ALL, tweeDEseqCountData, GSEABase, annotate, org.Hs.eg.db, Biobase, genefilter, hgu95av2.db, edgeR, BiocStyle
-LazyData: yes
-biocViews: Software, StatisticalMethod, DifferentialExpression
+biocViews: Software, StatisticalMethod, GeneExpression, DifferentialExpression
 Description: Gene set analysis using specific alternative hypotheses. Tests for differential expression, scale and net correlation structure.
 License: GPL (>=2)
